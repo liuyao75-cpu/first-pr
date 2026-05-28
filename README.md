@@ -10,5 +10,5 @@ A personal collection of notes and resources.
 
 ## Usage
 
-Browse the folders to find notes by topic.
-Browse the files to find notes by date.
+- Browse folders to find notes by topic.
+- Browse files to find notes by date.
